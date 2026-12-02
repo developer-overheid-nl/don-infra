@@ -28,7 +28,7 @@ images:
     newTag: test-6a7da9bfe048a2a8325ae5eb682f8eb34be49aeb
   - name: ort-runner
     newName: ghcr.io/developer-overheid-nl/ort-runner
-    newTag: 65eaeebac7bd0fbf2ddfb15d2f32c509a32629f1
+    newTag: 5dd44be6708838c8e0c168b22025d60406d782ab
   - name: ort-config
     newName: ghcr.io/developer-overheid-nl/ort-config
     newTag: v0.0.2
