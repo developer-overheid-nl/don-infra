@@ -106,7 +106,14 @@ flowchart LR
 
 ## SOPS publieke sleutels
 
-Alle secrets zijn [versleuteld met SOPS](https://digilab.overheid.nl/docs/digilab-onboarding/#secret-encryption), met gebruik van de volgende publieke sleutels:
+Alle secrets zijn [versleuteld met SOPS](https://digilab.overheid.nl/docs/digilab-onboarding/#secret-encryption).
+
+Elke namespace heeft een post-quantum age-sleutel. De publieke sleutel staat in
+[platform/flux/core](https://gitlab.com/digilab.overheid.nl/platform/flux/core/-/tree/main/sops-public-keys/digikluster),
+in het bestand `don-<app>-<test|prod>.pub`. Versleutel elk secret ook met de offline
+break-glass-sleutel van digikluster. Dat is de tweede sleutel in `flux-system.pub` in dezelfde map.
+
+De oude X25519-sleutels hieronder werken nog. Een volgende wijziging verwijdert ze.
 
 ### Test
 
@@ -146,7 +153,7 @@ Versleutelen:
 sops \
   --encrypt \
   --encrypted-regex '^(data|stringData)$' \
-  --age <PUBLIC KEY> \
+  --age <NAMESPACE KEY>,<BREAK-GLASS KEY> \
   --in-place \
   <SECRET>.yaml
 ```
