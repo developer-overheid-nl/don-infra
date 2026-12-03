@@ -104,59 +104,38 @@ flowchart LR
   skillsreg -->|harvest| github[(GitHub)]
 ```
 
-## SOPS publieke sleutels
+## SOPS-sleutels
 
 Alle secrets zijn [versleuteld met SOPS](https://digilab.overheid.nl/docs/digilab-onboarding/#secret-encryption).
 
-Elke namespace heeft een post-quantum age-sleutel. De publieke sleutel staat in
-[platform/flux/core](https://gitlab.com/digilab.overheid.nl/platform/flux/core/-/tree/main/sops-public-keys/digikluster),
-in het bestand `don-<app>-<test|prod>.pub`. Versleutel elk secret ook met de offline
-break-glass-sleutel van digikluster. Dat is de tweede sleutel in `flux-system.pub` in dezelfde map.
+Elke namespace heeft een post-quantum age-sleutel. [`.sops.yaml`](.sops.yaml) koppelt elke map
+`apps/<app>/overlays/<test|prod>/` aan twee sleutels:
 
-De oude X25519-sleutels hieronder werken nog. Een volgende wijziging verwijdert ze.
+- de publieke sleutel van de namespace `tn-don-<app>-<test|prod>`;
+- de offline break-glass-sleutel van digikluster.
 
-### Test
-
-- api: `age17uzpswwz9g0frdfy7md5kvlvkcw6pkd9k3k2cad6mfe0zdvcm9pscyzd7v`
-- auth: `age1jg3eun7lsymd3saszvynys3x8c5dk3q0m55qujyk9tgu4u8dk93ss86qwu`
-- community: `age122ph8qunemp7hz9hughd3nx65dlef4dcqu79c6psyn8se377w5hq486cdw`
-- frontend: `age17n4n96sqw3rx7a5exuqascs69h8d3wux0746xvldae3x7kv4zu8q5m75pe`
-- search: `age1vg75nw5vk2vndzzud8sdvc5w9wtjz0ztejxrsuyg3dzjlpj9n5es94kzzn`
-- static: `age12k87tkhgdr7s309k6rcpss9x8df62tw9v0haxswtzd2mwr6jwacs858ac2`
-- analytics: `age1zy02fydy9s4e5x2lzut7red9rdk4njazet39htmskj63wqzxvuwqjw0jt0`
-- oss: `age1ku5kl8lmkhfe6g0ednujus3tjwn2hc2msjk0dq70u40sc8u0cgzqgp34uy`
-
-### Productie
-
-- api: `age1lt8huh6hzlcjg749dmptaad2wmssct5v99y8jz9yhd5xt62vcyyqg0z5j6`
-- auth: `age13lfhkxpletvsxwz84p8nllgahsp8l350a2n7kdthh3tle78xgerqwhqk27`
-- frontend: `age1gpl0td68sdh0u5q5dpcdh7dh3w5uzj9n0w3j6028hv0f5hqr2ysqq9mns0`
-- search: `age16g3k56fseufjxsh3pmt07cg7llesz2crzaw6nq7l49j9gtrv24jqu4epuk`
-- static: `age10jzjgvj847xvaqhknc2j0dreuutrr9tjmkek9xgse6h7nxlpdshsmf2l8q`
-- analytics: `age1hfarccnhjakg4x8e6dsgmq8x4736f5vegavp3qtyp37xvs7fccvsqa0qsf`
-- oss: `age1g59lru89pjncetzrnlr23cc4vq6rct5npsc9xcf89v26slm6g5msh579ue`
+Je hoeft de sleutels dus niet zelf op te geven. Je hebt sops 3.12 of hoger nodig, en age 1.3
+of hoger.
 
 ## Secrets aanmaken
 
-Maak een sjabloonbestand voor een secret:
+Maak een sjabloonbestand voor een secret in de map van de app en de omgeving:
 
 ```bash
 kubectl create secret generic <SECRET> \
 --from-literal=<KEY>=<VALUE> \
 --dry-run=client \
--o yaml > <SECRET>.yaml
+-o yaml > apps/<app>/overlays/<test|prod>/<SECRET>.yaml
 ```
 
 Versleutelen:
 
+```bash
+sops --encrypt --in-place apps/<app>/overlays/<test|prod>/<SECRET>.yaml
 ```
-sops \
-  --encrypt \
-  --encrypted-regex '^(data|stringData)$' \
-  --age <NAMESPACE KEY>,<BREAK-GLASS KEY> \
-  --in-place \
-  <SECRET>.yaml
-```
+
+Een nieuwe namespace heeft ook een nieuwe regel in `.sops.yaml` nodig. De publieke sleutel
+krijg je van Digilab.
 
 ## Nieuw schema aanmaken
 
