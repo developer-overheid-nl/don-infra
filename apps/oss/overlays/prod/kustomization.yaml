@@ -28,7 +28,7 @@ images:
     newTag: cdb1a5c6164456f475975ffdfc95f96f9da7a484
   - name: ort-config
     newName: ghcr.io/developer-overheid-nl/ort-config
-    newTag: v0.0.3
+    newTag: v0.0.4
   - name: don-crawler
     newName: ghcr.io/developer-overheid-nl/don-crawler
     newTag: 902152045b7bc862e0ac6972f002f8de5d0ab2e2

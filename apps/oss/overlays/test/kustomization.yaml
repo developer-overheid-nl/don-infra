@@ -31,7 +31,7 @@ images:
     newTag: 5dd44be6708838c8e0c168b22025d60406d782ab
   - name: ort-config
     newName: ghcr.io/developer-overheid-nl/ort-config
-    newTag: v0.0.3
+    newTag: v0.0.4
 patches:
   # Keep in sync with base: CRAWL_STALE_AFTER_HOURS is intentionally env[0].
   - target:
