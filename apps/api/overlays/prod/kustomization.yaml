@@ -19,6 +19,7 @@ resources:
   - opa-alerting.yaml
   - platform-alerting.yaml
   - schema-register.yaml
+  - ../../../monitoring
 namespace: tn-don-api-prod
 namePrefix: don-api-
 images:

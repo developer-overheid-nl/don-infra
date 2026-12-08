@@ -1,0 +1,17 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+# Grafana-dashboards voor de Grafana van team DON. Wordt opgenomen in
+# apps/api/overlays/prod, zodat alles in tn-don-api-prod landt.
+resources:
+  - grafana-dashboards.yaml
+configMapGenerator:
+  - name: dashboard-productie-logs
+    files:
+      - dashboard.json=dashboard/don-productie-logs.json
+  - name: dashboard-productie-status
+    files:
+      - dashboard.json=dashboard/don-productie-statusdashboard.json
+# Laat kustomize de ConfigMap-naam (met prefix en hash) ook in
+# GrafanaDashboard.spec.configMapRef.name invullen.
+configurations:
+  - kustomizeconfig.yaml

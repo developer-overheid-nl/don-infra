@@ -15,7 +15,7 @@ Het project is opgedeeld in meerdere applicaties. Elke applicatie heeft een eige
 | [oss](./apps/oss/) | oss-register, oss-register-site, oss-crawler; ort-runner (alleen test) | `oss` |
 | [search](./apps/search/) | Typesense | `search` |
 | [static](./apps/static/) | static, source-meta | `static` |
-| [monitoring](./apps/monitoring/) | Grafana-dashboards (alerting staat in `api/overlays/prod`) | — |
+| [monitoring](./apps/monitoring/) | Grafana-dashboards, opgenomen in `api/overlays/prod` (alerting staat ook daar) | `api` (prod) |
 
 De APISIX-gateway draait in de namespace `apisix` en wordt beheerd door Digilab. DON beheert de `ApisixRoute`-, `ApisixUpstream`- en `ApisixPluginConfig`-objecten in `tn-don-api-<omgeving>`, met de IngressClass `apisix-don-<omgeving>`. Lokaal draait APISIX nog in het eigen cluster (`apps/api/overlays/local`).
 
