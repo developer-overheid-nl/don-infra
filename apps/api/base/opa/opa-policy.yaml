@@ -34,12 +34,12 @@ data:
       "events:read",
       "skills:read",
       "sources:read",
+      "tools",
     ]
 
     trusted_api_key_scopes := array.concat(default_allowed_api_key_scopes, [
       "apis:write",
       "organisations:write",
-      "tools",
       "repositories:write",
       "gitOrganisations:write",
       "schemas:write",

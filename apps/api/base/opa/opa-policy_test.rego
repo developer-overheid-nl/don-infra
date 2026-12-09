@@ -43,7 +43,7 @@ test_keycloak_untrusted_profile_is_read_only_at_100 if {
   object.get(response.headers, "X-OPA-Rate-Limit", "") == "100"
   all_required_scopes_present(info, ["apis:read", "events:read"])
   not all_required_scopes_present(info, ["apis:write"])
-  not all_required_scopes_present(info, ["tools"])
+  all_required_scopes_present(info, ["tools"])
 }
 
 test_keycloak_trusted_profile_can_write_at_500 if {
