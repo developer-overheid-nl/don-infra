@@ -104,6 +104,37 @@ flowchart LR
   skillsreg -->|harvest| github[(GitHub)]
 ```
 
+## Keycloak-beheer
+
+De admin-console van Keycloak en de realm `master` zijn niet publiek bereikbaar.
+De HTTPRoute in [`apps/auth/overlays/<omgeving>/http-route.yaml`](./apps/auth/overlays/prod/http-route.yaml)
+laat van buiten alleen deze paden door:
+
+| Pad | Waarvoor |
+|---|---|
+| `/realms/don` | Login, tokens en introspectie (apps, OPA, tools, crawler) |
+| `/resources` | Opmaak van de login- en accountpagina's |
+| `/admin/realms/don` | Admin-API voor OPA (scopes van API-keys); vereist een token |
+
+Alle andere paden geven een 404, ook `/admin/master/console` en `/realms/master`.
+
+Voor beheer gebruik je een port-forward:
+
+```bash
+# Prod
+kubectl -n tn-don-auth-prod port-forward svc/don-auth-keycloak 8080:80
+
+# Test
+kubectl -n tn-don-auth-test port-forward svc/don-auth-keycloak 8080:80
+```
+
+Open daarna <http://localhost:8080/admin/> en log in met de admin-gebruiker.
+Dat werkt omdat `KC_HOSTNAME_STRICT=false`: Keycloak gebruikt dan de host van
+het request (`localhost:8080`) voor de links in de console.
+
+Heb je van buiten een extra pad nodig, bijvoorbeeld voor een nieuwe realm?
+Voeg dan een `PathPrefix`-match toe aan de HTTPRoute van prod en test.
+
 ## SOPS-sleutels
 
 Alle secrets zijn [versleuteld met SOPS](https://digilab.overheid.nl/docs/digilab-onboarding/#secret-encryption).
