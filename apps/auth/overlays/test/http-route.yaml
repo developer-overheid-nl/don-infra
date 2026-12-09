@@ -11,8 +11,28 @@ spec:
       sectionName: tn-don-test
   hostnames:
     - set-in-overlay
+  # Alleen wat van buiten nodig is. De admin-console en de realm master zijn
+  # alleen via port-forward bereikbaar:
+  #   kubectl -n tn-don-auth-<omgeving> port-forward svc/don-auth-keycloak 8080:80
+  #   en dan http://localhost:8080/admin/
+  # Andere paden matchen geen regel en geven een 404.
   rules:
-    - backendRefs:
+    - matches:
+        # Login, tokens, introspectie en account van de realm don.
+        - path:
+            type: PathPrefix
+            value: /realms/don
+        # Opmaak (css, js, afbeeldingen) van de login- en accountpagina's.
+        - path:
+            type: PathPrefix
+            value: /resources
+        # Admin-REST-API van de realm don: OPA zoekt hier de scopes van
+        # API-keys op via de publieke URL (OPA_KEYCLOAK_ADMIN_API_URL).
+        # Vereist een token met realm-management-rechten.
+        - path:
+            type: PathPrefix
+            value: /admin/realms/don
+      backendRefs:
         - name: don-auth-keycloak
           kind: Service
           port: 80
