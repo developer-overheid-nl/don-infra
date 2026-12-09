@@ -25,7 +25,7 @@ images:
     newTag: test-526d7752ee9d7d1ef1c5f7f0c9ccecc3e404a6a4
   - name: don-crawler
     newName: ghcr.io/developer-overheid-nl/don-crawler
-    newTag: test-73ddcd9684e04e209a8ede2b5619a3625a374506
+    newTag: test-bb25797ce28a950945b0f170da2b536c66da0590
   - name: ort-runner
     newName: ghcr.io/developer-overheid-nl/ort-runner
     newTag: 5dd44be6708838c8e0c168b22025d60406d782ab
