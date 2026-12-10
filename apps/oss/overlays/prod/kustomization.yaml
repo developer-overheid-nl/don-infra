@@ -31,7 +31,7 @@ images:
     newTag: v0.0.4
   - name: don-crawler
     newName: ghcr.io/developer-overheid-nl/don-crawler
-    newTag: 3310a4b372354b54afa9b74b6a9181391c0d6cc2
+    newTag: af648c289cc4df136f5c8849c512f604d80146f8
 patches:
   - target:
       kind: HTTPRoute
