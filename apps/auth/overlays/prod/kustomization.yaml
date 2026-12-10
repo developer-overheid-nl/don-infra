@@ -36,6 +36,28 @@ patches:
       - op: replace
         path: /spec/values/extraEnvVars/8/value
         value: xforwarded
+      # Vaste hostname: issuer en links zijn altijd de publieke URL, ook als een
+      # client een andere X-Forwarded-Host meestuurt. Diensten in het cluster
+      # kunnen via de interne service-URL praten (backchannel), en de
+      # admin-console werkt via port-forward op localhost:8080.
+      - op: replace
+        path: /spec/values/extraEnvVars/7/value
+        value: "true"
+      - op: add
+        path: /spec/values/extraEnvVars/-
+        value:
+          name: KC_HOSTNAME
+          value: https://auth.developer.overheid.nl
+      - op: add
+        path: /spec/values/extraEnvVars/-
+        value:
+          name: KC_HOSTNAME_BACKCHANNEL_DYNAMIC
+          value: "true"
+      - op: add
+        path: /spec/values/extraEnvVars/-
+        value:
+          name: KC_HOSTNAME_ADMIN
+          value: http://localhost:8080
   - target:
       kind: HTTPRoute
       name: http-route
