@@ -37,7 +37,7 @@ images:
     newTag: 3206212607de143e1177373c7826c988dca202bf
   - name: don-schema-register
     newName: ghcr.io/developer-overheid-nl/don-schema-register
-    newTag: f8fb806057662f4668af4157f999862d697849b6
+    newTag: c2cdcfaf24775d946a67b962135a04fb37e6da47
 patches:
   - path: opa-runtime-patch.yaml
   - target:
