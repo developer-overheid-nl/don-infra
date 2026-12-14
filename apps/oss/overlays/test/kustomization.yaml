@@ -22,7 +22,7 @@ images:
     newTag: test-b1e4044183f02b29b4d70af41b7d61b5cdf92a79
   - name: don-register-oss-site
     newName: ghcr.io/developer-overheid-nl/don-register-oss-site
-    newTag: test-fad88f6c70a06d5841e96fc9f4cbdb42173c9b7b
+    newTag: test-50dcbf1ba8cc72ae670332aae1475fcee4b472e0
   - name: don-crawler
     newName: ghcr.io/developer-overheid-nl/don-crawler
     newTag: test-bb25797ce28a950945b0f170da2b536c66da0590
