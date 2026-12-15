@@ -36,7 +36,8 @@ images:
   - name: don-register-schema-site
     newName: ghcr.io/developer-overheid-nl/don-register-schema-site
     newTag: 32753de8eb14c83dd4214ad8fc81da463b91f303
-  # TODO: release-tag zodra don-register-site#440 op main staat.
+  # Bewust de test-build van de branch van don-register-site#440, tot die op
+  # main staat en deploy-prod.yml de skills-site meeneemt.
   - name: don-register-skills-site
     newName: ghcr.io/developer-overheid-nl/don-register-skills-site
     newTag: test-f08c4707de30dfc143ddb5df1fff4a27fff58d1b
@@ -46,10 +47,9 @@ images:
   - name: don-schema-register
     newName: ghcr.io/developer-overheid-nl/don-schema-register
     newTag: f8fb806057662f4668af4157f999862d697849b6
-  # TODO: release-tag zodra don-skills-register#1 op main staat.
   - name: don-skills-register
     newName: ghcr.io/developer-overheid-nl/don-skills-register
-    newTag: test-204f9164d48eb6f1e1f054d9ca0ff7f1d4a37060
+    newTag: 663af95bcfcae19b5013f0534ffd6f7efd3dc90a
 patches:
   - path: opa-runtime-patch.yaml
   - target:
