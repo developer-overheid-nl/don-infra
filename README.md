@@ -8,7 +8,7 @@ Het project is opgedeeld in meerdere applicaties. Elke applicatie heeft een eige
 
 | Applicatie | Componenten | Hostnamen (prod) |
 | --- | --- | --- |
-| [api](./apps/api/) | APISIX-routes (`ApisixRoute`), OPA, api-register, register-site, tools, schema-register, schema-register-site, skills-register (alleen test) | `api`, `apis`, `schemas` |
+| [api](./apps/api/) | APISIX-routes (`ApisixRoute`), OPA, api-register, register-site, tools, schema-register, schema-register-site, skills-register, skills-register-site | `api`, `apis`, `schemas`, `skills` |
 | [auth](./apps/auth/) | Keycloak | `auth` |
 | [db](./apps/db/) | Postgres (CloudNativePG) | — |
 | [frontend](./apps/frontend/) | developer.overheid.nl | `developer.overheid.nl` |
@@ -36,7 +36,7 @@ flowchart LR
     tools[tools]
     schemareg[schema-register]
     schemasite[schema-register-site]
-    skillsreg[skills-register<br/><i>alleen test</i>]
+    skillsreg[skills-register]
   end
 
   subgraph oss [tn-don-oss]

@@ -4,8 +4,11 @@ resources:
   - ../../base
   - ../../base/schema-register
   - ../../base/schema-register-site
+  - ../../base/skills-register
+  - ../../base/skills-register-site
   - register-site-http-route.yaml
   - schema-register-site-http-route.yaml
+  - skills-register-site-http-route.yaml
   - apisix-http-route.yaml
   - register-site.yaml
   - tools-secret.yaml
@@ -19,6 +22,7 @@ resources:
   - opa-alerting.yaml
   - platform-alerting.yaml
   - schema-register.yaml
+  - skills-register.yaml
   - ../../../monitoring
 namespace: tn-don-api-prod
 namePrefix: don-api-
@@ -32,12 +36,20 @@ images:
   - name: don-register-schema-site
     newName: ghcr.io/developer-overheid-nl/don-register-schema-site
     newTag: 32753de8eb14c83dd4214ad8fc81da463b91f303
+  # TODO: release-tag zodra don-register-site#440 op main staat.
+  - name: don-register-skills-site
+    newName: ghcr.io/developer-overheid-nl/don-register-skills-site
+    newTag: test-f08c4707de30dfc143ddb5df1fff4a27fff58d1b
   - name: don-tools-api
     newName: ghcr.io/developer-overheid-nl/don-api-tools
     newTag: 3206212607de143e1177373c7826c988dca202bf
   - name: don-schema-register
     newName: ghcr.io/developer-overheid-nl/don-schema-register
     newTag: f8fb806057662f4668af4157f999862d697849b6
+  # TODO: release-tag zodra don-skills-register#1 op main staat.
+  - name: don-skills-register
+    newName: ghcr.io/developer-overheid-nl/don-skills-register
+    newTag: test-204f9164d48eb6f1e1f054d9ca0ff7f1d4a37060
 patches:
   - path: opa-runtime-patch.yaml
   - target:
@@ -70,6 +82,13 @@ patches:
       - op: replace
         path: /spec/hostnames/0
         value: schemas.developer.overheid.nl
+  - target:
+      kind: HTTPRoute
+      name: skills-register-site-http-route
+    patch: |
+      - op: replace
+        path: /spec/hostnames/0
+        value: skills.developer.overheid.nl
   - target:
       kind: Deployment
       name: schema-register-dpl
