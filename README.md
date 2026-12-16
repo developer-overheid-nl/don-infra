@@ -114,9 +114,10 @@ laat van buiten alleen deze paden door:
 |---|---|
 | `/realms/don` | Login, tokens en introspectie (apps, OPA, tools, crawler) |
 | `/resources` | Opmaak van de login- en accountpagina's |
-| `/admin/realms/don` | Admin-API voor OPA (scopes van API-keys); vereist een token |
 
-Alle andere paden geven een 404, ook `/admin/master/console` en `/realms/master`.
+Alle andere paden geven een 404, ook `/admin/master/console`, `/realms/master`
+en de admin-API (`/admin/realms/don`). OPA en tools praten met de admin-API via
+de interne service-URL (`http://don-auth-keycloak.tn-don-auth-<omgeving>`).
 
 Voor beheer gebruik je een port-forward:
 
@@ -129,8 +130,9 @@ kubectl -n tn-don-auth-test port-forward svc/don-auth-keycloak 8080:80
 ```
 
 Open daarna <http://localhost:8080/admin/> en log in met de admin-gebruiker.
-Dat werkt omdat `KC_HOSTNAME_STRICT=false`: Keycloak gebruikt dan de host van
-het request (`localhost:8080`) voor de links in de console.
+Dat werkt omdat `KC_HOSTNAME_ADMIN=http://localhost:8080` en de realm `master`
+`frontendUrl=http://localhost:8080` heeft. De issuer van de realm `don` staat
+vast op de publieke hostname (`KC_HOSTNAME`, `KC_HOSTNAME_STRICT=true`).
 
 Heb je van buiten een extra pad nodig, bijvoorbeeld voor een nieuwe realm?
 Voeg dan een `PathPrefix`-match toe aan de HTTPRoute van prod en test.
