@@ -27,7 +27,7 @@ spec:
     image:
       registry: docker.io
       repository: keycloak/keycloak
-      tag: "26.8.3"
+      tag: "26.8.4"
       digest: ""
       pullPolicy: IfNotPresent
       pullSecrets: []
