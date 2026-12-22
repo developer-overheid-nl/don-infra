@@ -43,7 +43,7 @@ images:
     newTag: test-938b02ade0c728bec52fc436f1be8601547eb294
   - name: don-skills-register
     newName: ghcr.io/developer-overheid-nl/don-skills-register
-    newTag: test-508f274a405bbc84693c1663650045e00c59066e
+    newTag: test-4e1af02cc41b2bd0f251442bcaf54441504fcb71
 patches:
   - target:
       kind: Deployment
