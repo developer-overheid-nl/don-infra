@@ -40,7 +40,7 @@ images:
     newTag: test-60f6f9b3b67fd8fcb999e555ccb2d0a05389beda
   - name: don-schema-register
     newName: ghcr.io/developer-overheid-nl/don-schema-register
-    newTag: test-938b02ade0c728bec52fc436f1be8601547eb294
+    newTag: test-02e281e8f3956a67360b482797497dd375300ca0
   - name: don-skills-register
     newName: ghcr.io/developer-overheid-nl/don-skills-register
     newTag: test-4e1af02cc41b2bd0f251442bcaf54441504fcb71
