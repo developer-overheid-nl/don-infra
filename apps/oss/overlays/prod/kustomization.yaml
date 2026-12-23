@@ -22,7 +22,7 @@ images:
     newTag: 15dfc468dd93a320cbd11669f7373ece403ae134
   - name: don-register-oss-site
     newName: ghcr.io/developer-overheid-nl/don-register-oss-site
-    newTag: 25d783f071bc13f4fc390bedfc9b4ccc0d9d2db9
+    newTag: 48d40c5b4a18ac0a3484f30148ae5b003238a9d9
   - name: ort-runner
     newName: ghcr.io/developer-overheid-nl/ort-runner
     newTag: 89de64d86b85b0e3583463a8f8c40820370ea000

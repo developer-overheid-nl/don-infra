@@ -32,15 +32,15 @@ images:
     newTag: 1ce26cc93de32ce06ec57b29c7104b87182e4e01
   - name: don-register-site
     newName: ghcr.io/developer-overheid-nl/don-register-site
-    newTag: 25d783f071bc13f4fc390bedfc9b4ccc0d9d2db9
+    newTag: 48d40c5b4a18ac0a3484f30148ae5b003238a9d9
   - name: don-register-schema-site
     newName: ghcr.io/developer-overheid-nl/don-register-schema-site
-    newTag: 25d783f071bc13f4fc390bedfc9b4ccc0d9d2db9
+    newTag: 48d40c5b4a18ac0a3484f30148ae5b003238a9d9
   # Bewust de test-build van de branch van don-register-site#440, tot die op
   # main staat en deploy-prod.yml de skills-site meeneemt.
   - name: don-register-skills-site
     newName: ghcr.io/developer-overheid-nl/don-register-skills-site
-    newTag: 25d783f071bc13f4fc390bedfc9b4ccc0d9d2db9
+    newTag: 48d40c5b4a18ac0a3484f30148ae5b003238a9d9
   - name: don-tools-api
     newName: ghcr.io/developer-overheid-nl/don-api-tools
     newTag: 3206212607de143e1177373c7826c988dca202bf
