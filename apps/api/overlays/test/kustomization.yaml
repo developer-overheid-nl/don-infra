@@ -37,7 +37,7 @@ images:
     newTag: test-f08c4707de30dfc143ddb5df1fff4a27fff58d1b
   - name: don-tools-api
     newName: ghcr.io/developer-overheid-nl/don-api-tools
-    newTag: test-60f6f9b3b67fd8fcb999e555ccb2d0a05389beda
+    newTag: test-b554aaa80a018a15afb6fd5dc5600cf20319dd24
   - name: don-schema-register
     newName: ghcr.io/developer-overheid-nl/don-schema-register
     newTag: test-02e281e8f3956a67360b482797497dd375300ca0
