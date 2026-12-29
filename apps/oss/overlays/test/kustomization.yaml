@@ -19,7 +19,7 @@ labels:
 images:
   - name: don-oss-register
     newName: ghcr.io/developer-overheid-nl/don-oss-register
-    newTag: test-d7d26e2f37ec608f2f53779350dbb08732114aec
+    newTag: test-fe93804aab1233c7be9a4fff7fa2f3c1bb114a13
   - name: don-register-oss-site
     newName: ghcr.io/developer-overheid-nl/don-register-oss-site
     newTag: test-2c9cc82835feaf7524f225e0fc7ea40850a22aad
