@@ -111,7 +111,6 @@ data:
               "description": "${role_create-client}",
               "composite": false,
               "clientRole": true,
-              "containerId": "53a92bac-2ae5-435c-a43e-25751de34d64",
               "attributes": {}
             },
             {
@@ -120,7 +119,6 @@ data:
               "description": "${role_view-realm}",
               "composite": false,
               "clientRole": true,
-              "containerId": "53a92bac-2ae5-435c-a43e-25751de34d64",
               "attributes": {}
             },
             {
@@ -129,7 +127,6 @@ data:
               "description": "${role_query-realms}",
               "composite": false,
               "clientRole": true,
-              "containerId": "53a92bac-2ae5-435c-a43e-25751de34d64",
               "attributes": {}
             },
             {
@@ -162,7 +159,6 @@ data:
                 }
               },
               "clientRole": true,
-              "containerId": "53a92bac-2ae5-435c-a43e-25751de34d64",
               "attributes": {}
             },
             {
@@ -178,7 +174,6 @@ data:
                 }
               },
               "clientRole": true,
-              "containerId": "53a92bac-2ae5-435c-a43e-25751de34d64",
               "attributes": {}
             },
             {
@@ -195,7 +190,6 @@ data:
                 }
               },
               "clientRole": true,
-              "containerId": "53a92bac-2ae5-435c-a43e-25751de34d64",
               "attributes": {}
             },
             {
@@ -204,7 +198,6 @@ data:
               "description": "${role_manage-identity-providers}",
               "composite": false,
               "clientRole": true,
-              "containerId": "53a92bac-2ae5-435c-a43e-25751de34d64",
               "attributes": {}
             },
             {
@@ -213,7 +206,6 @@ data:
               "description": "${role_impersonation}",
               "composite": false,
               "clientRole": true,
-              "containerId": "53a92bac-2ae5-435c-a43e-25751de34d64",
               "attributes": {}
             },
             {
@@ -222,7 +214,6 @@ data:
               "description": "${role_query-groups}",
               "composite": false,
               "clientRole": true,
-              "containerId": "53a92bac-2ae5-435c-a43e-25751de34d64",
               "attributes": {}
             },
             {
@@ -231,7 +222,6 @@ data:
               "description": "${role_view-events}",
               "composite": false,
               "clientRole": true,
-              "containerId": "53a92bac-2ae5-435c-a43e-25751de34d64",
               "attributes": {}
             },
             {
@@ -240,7 +230,6 @@ data:
               "description": "${role_manage-realm}",
               "composite": false,
               "clientRole": true,
-              "containerId": "53a92bac-2ae5-435c-a43e-25751de34d64",
               "attributes": {}
             },
             {
@@ -249,7 +238,6 @@ data:
               "description": "${role_query-clients}",
               "composite": false,
               "clientRole": true,
-              "containerId": "53a92bac-2ae5-435c-a43e-25751de34d64",
               "attributes": {}
             },
             {
@@ -258,7 +246,6 @@ data:
               "description": "${role_manage-authorization}",
               "composite": false,
               "clientRole": true,
-              "containerId": "53a92bac-2ae5-435c-a43e-25751de34d64",
               "attributes": {}
             },
             {
@@ -267,7 +254,6 @@ data:
               "description": "${role_view-identity-providers}",
               "composite": false,
               "clientRole": true,
-              "containerId": "53a92bac-2ae5-435c-a43e-25751de34d64",
               "attributes": {}
             },
             {
@@ -276,7 +262,6 @@ data:
               "description": "${role_manage-clients}",
               "composite": false,
               "clientRole": true,
-              "containerId": "53a92bac-2ae5-435c-a43e-25751de34d64",
               "attributes": {}
             },
             {
@@ -285,7 +270,6 @@ data:
               "description": "${role_query-users}",
               "composite": false,
               "clientRole": true,
-              "containerId": "53a92bac-2ae5-435c-a43e-25751de34d64",
               "attributes": {}
             },
             {
@@ -294,7 +278,6 @@ data:
               "description": "${role_manage-users}",
               "composite": false,
               "clientRole": true,
-              "containerId": "53a92bac-2ae5-435c-a43e-25751de34d64",
               "attributes": {}
             },
             {
@@ -303,7 +286,6 @@ data:
               "description": "${role_view-authorization}",
               "composite": false,
               "clientRole": true,
-              "containerId": "53a92bac-2ae5-435c-a43e-25751de34d64",
               "attributes": {}
             },
             {
@@ -312,7 +294,6 @@ data:
               "description": "${role_manage-events}",
               "composite": false,
               "clientRole": true,
-              "containerId": "53a92bac-2ae5-435c-a43e-25751de34d64",
               "attributes": {}
             }
           ],
@@ -324,7 +305,6 @@ data:
               "name": "uma_protection",
               "composite": false,
               "clientRole": true,
-              "containerId": "1937572f-ac32-462b-9815-905c12afc949",
               "attributes": {}
             }
           ],
@@ -335,7 +315,6 @@ data:
               "name": "uma_protection",
               "composite": false,
               "clientRole": true,
-              "containerId": "f71422c9-bc0f-4ca6-ae48-c7176513c38f",
               "attributes": {}
             }
           ],
@@ -347,7 +326,6 @@ data:
               "description": "${role_read-token}",
               "composite": false,
               "clientRole": true,
-              "containerId": "d683379a-cfef-4dff-a346-35d078b63f8f",
               "attributes": {}
             }
           ],
@@ -358,7 +336,6 @@ data:
               "description": "${role_view-profile}",
               "composite": false,
               "clientRole": true,
-              "containerId": "bc34fa63-f9b2-4790-b85a-d5dd49bc0fb6",
               "attributes": {}
             },
             {
@@ -367,7 +344,6 @@ data:
               "description": "${role_manage-account-links}",
               "composite": false,
               "clientRole": true,
-              "containerId": "bc34fa63-f9b2-4790-b85a-d5dd49bc0fb6",
               "attributes": {}
             },
             {
@@ -376,7 +352,6 @@ data:
               "description": "${role_view-consent}",
               "composite": false,
               "clientRole": true,
-              "containerId": "bc34fa63-f9b2-4790-b85a-d5dd49bc0fb6",
               "attributes": {}
             },
             {
@@ -392,7 +367,6 @@ data:
                 }
               },
               "clientRole": true,
-              "containerId": "bc34fa63-f9b2-4790-b85a-d5dd49bc0fb6",
               "attributes": {}
             },
             {
@@ -408,7 +382,6 @@ data:
                 }
               },
               "clientRole": true,
-              "containerId": "bc34fa63-f9b2-4790-b85a-d5dd49bc0fb6",
               "attributes": {}
             },
             {
@@ -417,7 +390,6 @@ data:
               "description": "${role_delete-account}",
               "composite": false,
               "clientRole": true,
-              "containerId": "bc34fa63-f9b2-4790-b85a-d5dd49bc0fb6",
               "attributes": {}
             },
             {
@@ -426,7 +398,6 @@ data:
               "description": "${role_view-applications}",
               "composite": false,
               "clientRole": true,
-              "containerId": "bc34fa63-f9b2-4790-b85a-d5dd49bc0fb6",
               "attributes": {}
             },
             {
@@ -435,7 +406,6 @@ data:
               "description": "${role_view-groups}",
               "composite": false,
               "clientRole": true,
-              "containerId": "bc34fa63-f9b2-4790-b85a-d5dd49bc0fb6",
               "attributes": {}
             }
           ],
@@ -576,7 +546,6 @@ data:
       },
       "clients": [
         {
-          "id": "bc34fa63-f9b2-4790-b85a-d5dd49bc0fb6",
           "clientId": "account",
           "name": "${client_account}",
           "rootUrl": "${authBaseUrl}",
@@ -622,7 +591,6 @@ data:
           ]
         },
         {
-          "id": "5c4f3afe-c4fe-4a71-ab02-81dad45ea7e3",
           "clientId": "account-console",
           "name": "${client_account-console}",
           "rootUrl": "${authBaseUrl}",
@@ -679,7 +647,6 @@ data:
           ]
         },
         {
-          "id": "2f1efcce-102c-45cf-9b41-90a90ffe115b",
           "clientId": "admin-cli",
           "name": "${client_admin-cli}",
           "surrogateAuthRequired": false,
@@ -724,7 +691,6 @@ data:
           ]
         },
         {
-          "id": "f71422c9-bc0f-4ca6-ae48-c7176513c38f",
           "clientId": "amsterdam-trusted-api",
           "name": "",
           "description": "",
@@ -798,7 +764,6 @@ data:
           ]
         },
         {
-          "id": "6da6c2cc-24f6-43ce-ba97-59549281e069",
           "clientId": "api-register-backend",
           "name": "",
           "description": "",
@@ -857,7 +822,6 @@ data:
           ]
         },
         {
-          "id": "d683379a-cfef-4dff-a346-35d078b63f8f",
           "clientId": "broker",
           "name": "${client_broker}",
           "surrogateAuthRequired": false,
@@ -898,7 +862,6 @@ data:
           ]
         },
         {
-          "id": "1937572f-ac32-462b-9815-905c12afc949",
           "clientId": "don-admin-client",
           "name": "Don admin client",
           "description": "",
@@ -963,7 +926,6 @@ data:
           ]
         },
         {
-          "id": "***REMOVED***",
           "clientId": "don-api-register",
           "name": "Don public client",
           "description": "Public key for don_api_register",
@@ -1022,7 +984,6 @@ data:
           ]
         },
         {
-          "id": "53a92bac-2ae5-435c-a43e-25751de34d64",
           "clientId": "realm-management",
           "name": "${client_realm-management}",
           "surrogateAuthRequired": false,
@@ -1063,7 +1024,6 @@ data:
           ]
         },
         {
-          "id": "1c1d68ca-ed26-4f03-bfac-186a2cd17e49",
           "clientId": "security-admin-console",
           "name": "${client_security-admin-console}",
           "rootUrl": "${authAdminUrl}",
