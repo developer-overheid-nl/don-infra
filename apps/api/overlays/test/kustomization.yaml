@@ -25,7 +25,7 @@ namePrefix: don-api-
 images:
   - name: don-api-register
     newName: ghcr.io/developer-overheid-nl/don-api-register
-    newTag: test-98b0b0569d5b0a1831fa4924e1926bbdc55b93ab
+    newTag: test-1e8e7640d49b1eb70c554584f413e227d139eabc
   - name: don-register-site
     newName: ghcr.io/developer-overheid-nl/don-register-site
     newTag: test-2c9cc82835feaf7524f225e0fc7ea40850a22aad
