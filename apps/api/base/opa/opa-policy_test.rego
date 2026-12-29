@@ -151,3 +151,44 @@ test_untrusted_api_key_can_read_skills_register if {
   not all_required_scopes_present(info, ["sources:write"])
   not all_required_scopes_present(info, ["organisations:write"])
 }
+
+mock_lookup_enabled(_) := {"status_code": 200, "body": {
+  "clientId": "partner-client",
+  "enabled": true,
+  "attributes": {"rate-limit-profile": "trusted"},
+}}
+
+mock_lookup_disabled(_) := {"status_code": 200, "body": {
+  "clientId": "partner-client",
+  "enabled": false,
+  "attributes": {"rate-limit-profile": "trusted"},
+}}
+
+mock_lookup_without_enabled(_) := {"status_code": 200, "body": {
+  "clientId": "partner-client",
+  "attributes": {"rate-limit-profile": "trusted"},
+}}
+
+test_enabled_client_is_valid_api_key if {
+  info := keycloak_api_key_info("api-key") with keycloak_client_lookup_response as mock_lookup_enabled
+    with data.apisix_auth as {"rate_limit": {"default": 100}}
+
+  info.active == true
+  info.profile == "trusted"
+}
+
+test_disabled_client_is_invalid_api_key if {
+  info := keycloak_api_key_info("api-key") with keycloak_client_lookup_response as mock_lookup_disabled
+    with data.apisix_auth as {"rate_limit": {"default": 100}}
+
+  info.active == false
+  info.status_code == 401
+}
+
+test_client_without_enabled_flag_is_invalid_api_key if {
+  info := keycloak_api_key_info("api-key") with keycloak_client_lookup_response as mock_lookup_without_enabled
+    with data.apisix_auth as {"rate_limit": {"default": 100}}
+
+  info.active == false
+  info.status_code == 401
+}

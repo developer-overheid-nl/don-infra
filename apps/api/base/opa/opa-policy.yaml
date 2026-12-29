@@ -259,7 +259,17 @@ data:
       resp.status_code == 200
       client_id := object.get(body, "clientId", "")
       client_id != ""
+      keycloak_client_enabled(body)
     }
+
+    # Een uitgeschakelde client is geen geldige API-key meer, ook al bestaat hij nog.
+    keycloak_api_key_info(api_key) := {"active": false, "error": "Invalid API key", "status_code": 401} if {
+      resp := keycloak_client_lookup_response(api_key)
+      resp.status_code == 200
+      not keycloak_client_enabled(object.get(resp, "body", {}))
+    }
+
+    keycloak_client_enabled(body) if object.get(body, "enabled", false) == true
 
     keycloak_api_key_info(api_key) := {"active": false, "error": object.get(object.get(resp, "error", {}), "message", "Failed to validate API key"), "status_code": 500} if {
       resp := keycloak_client_lookup_response(api_key)

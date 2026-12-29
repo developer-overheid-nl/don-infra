@@ -139,7 +139,6 @@ data:
       },
       "clients": [
         {
-          "id": "e2d47983-6fd5-4b2e-92a6-98669e686a69",
           "clientId": "account",
           "name": "${client_account}",
           "rootUrl": "${authBaseUrl}",
@@ -186,7 +185,6 @@ data:
           ]
         },
         {
-          "id": "041b2466-d09d-492e-9920-550f61a69c2c",
           "clientId": "account-console",
           "name": "${client_account-console}",
           "rootUrl": "${authBaseUrl}",
@@ -244,7 +242,6 @@ data:
           ]
         },
         {
-          "id": "9d343299-1ca6-41a6-9970-d392d2b27a29",
           "clientId": "admin-cli",
           "name": "${client_admin-cli}",
           "surrogateAuthRequired": false,
@@ -287,7 +284,6 @@ data:
           ]
         },
         {
-          "id": "caec3ce8-4865-449e-a31d-66f68205430d",
           "clientId": "bla",
           "surrogateAuthRequired": false,
           "enabled": true,
@@ -330,7 +326,6 @@ data:
           ]
         },
         {
-          "id": "2419f445-9568-4bdb-b61e-08d930785141",
           "clientId": "broker",
           "name": "${client_broker}",
           "surrogateAuthRequired": false,
@@ -372,7 +367,6 @@ data:
           ]
         },
         {
-          "id": "6d3968e4-1a28-4938-a1f2-96a054420dc3",
           "clientId": "partner-api-key-demo",
           "surrogateAuthRequired": false,
           "enabled": true,
@@ -417,7 +411,6 @@ data:
           ]
         },
         {
-          "id": "840a46ae-0731-4b33-a5d1-819ab95d8976",
           "clientId": "partner-api-key-demo-2",
           "surrogateAuthRequired": false,
           "enabled": true,
@@ -462,7 +455,6 @@ data:
           ]
         },
         {
-          "id": "330c1bed-9b21-4568-aad3-5020fb82c1b9",
           "clientId": "partner-api-key-demo-3",
           "surrogateAuthRequired": false,
           "enabled": true,
@@ -507,7 +499,6 @@ data:
           ]
         },
         {
-          "id": "c201ef50-932e-4c6c-869d-7829c9d6acf7",
           "clientId": "partner-api-key-demo-4",
           "surrogateAuthRequired": false,
           "enabled": true,
@@ -550,7 +541,6 @@ data:
           ]
         },
         {
-          "id": "228e88cc-2f82-4a3b-b98d-84c862da6581",
           "clientId": "public_api",
           "name": "",
           "description": "",
@@ -605,7 +595,6 @@ data:
           ]
         },
         {
-          "id": "e1752908-a4d7-41fc-a50b-70dfac693c6c",
           "clientId": "realm-management",
           "name": "${client_realm-management}",
           "surrogateAuthRequired": false,
@@ -647,7 +636,6 @@ data:
           ]
         },
         {
-          "id": "9c02ece6-a651-419e-93b5-a0a62691ba0c",
           "clientId": "security-admin-console",
           "name": "${client_security-admin-console}",
           "rootUrl": "${authAdminUrl}",
@@ -716,7 +704,6 @@ data:
           ]
         },
         {
-          "id": "f55e5909-2fe1-40a1-bb38-95a089312a14",
           "clientId": "test_client",
           "name": "",
           "description": "",
