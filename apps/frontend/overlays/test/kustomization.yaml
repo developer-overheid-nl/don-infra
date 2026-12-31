@@ -11,7 +11,7 @@ commonLabels:
 images:
   - name: static
     newName: ghcr.io/developer-overheid-nl/don-site
-    newTag: test-637eaa0006ab1806d5d2a325ed561e8d12f98d35
+    newTag: test-5189587b13ccc2833f039056bc692edc39bd210a
 patches:
   - target:
       kind: HTTPRoute
